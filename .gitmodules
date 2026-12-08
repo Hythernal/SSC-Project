@@ -1,0 +1,4 @@
+[submodule "ReportLatex"]
+	path = ReportLatex
+	url = https://github.com/Hythernal/SSC-II-Report.git
+	branch = main
