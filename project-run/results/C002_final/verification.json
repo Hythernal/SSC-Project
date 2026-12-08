@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-13T21:36:10.023651+00:00",
+  "checks": {
+    "verify_C002.py_approval": true,
+    "verify_F001.py_approval": true,
+    "manifest_inputs_outputs_and_code": true,
+    "exact_grid_count_and_uniqueness": true,
+    "all_states_on_approved_grid": true,
+    "whole_fit_vectors_preserved": true,
+    "independent_rate_law": true,
+    "rate_bounds_and_identity_controls": true,
+    "monotonic_and_inventory_bounds": true,
+    "independent_raw_predictions_and_residuals": true,
+    "source_and_mapped_extrapolation_flags": true,
+    "RMSE_independently_recomputed": true,
+    "conditional_characteristic_times": true,
+    "independent_joint_validation_envelopes": true,
+    "inverse_diagnostic_round_trip": true,
+    "no_milled_refit_or_new_physical_inputs": true,
+    "reported_zero_coverage_supported": true,
+    "original_thermodynamic_results_preserved": true,
+    "mobility_branch_leaves_equilibrium_unchanged": true,
+    "hypotheses_and_output_deferrals_explicit": true
+  },
+  "failed": [],
+  "limits": "Algebra, approval provenance, lumped bounds and evaluated scenarios only. No experimental validation of assumed density/rate law; no spatial conservation or analytical PDE agreement claimed."
+}

@@ -1,0 +1,484 @@
+{
+  "created_on_local": "2026-11-11T16:15:49+01:00",
+  "source_files": {
+    "S01": "71a3c0af57418de5589dd6023594aa3dd16774ebc705c8e856ead8ecae1cae54",
+    "S02": "94ce8f9dfcba673714e8452aed3342e49d24dc6adf3d36ce3a41f2d3aa88ca77",
+    "S03": "39b57d9cbfb399380722005ff18143146b72704fe4008e4100c1cbe81bf6aa19"
+  },
+  "calibrations": {
+    "H99-F4": {
+      "id": "H99-F4",
+      "image": "huot-p4-image0.png",
+      "image_sha256": "6e465a96b8bd14b136b6df5cf7755d3342f56d40733595234a0869a5626b02cd",
+      "image_size": [
+        3332,
+        3680
+      ],
+      "coordinate_system": "native image pixels, origin top left",
+      "x_anchors": [
+        [
+          377.5,
+          0
+        ],
+        [
+          3224,
+          2000
+        ]
+      ],
+      "y_anchors": [
+        [
+          55,
+          8
+        ],
+        [
+          461,
+          7
+        ],
+        [
+          867.5,
+          6
+        ],
+        [
+          1275.5,
+          5
+        ],
+        [
+          1683,
+          4
+        ],
+        [
+          2089,
+          3
+        ],
+        [
+          2496,
+          2
+        ],
+        [
+          2901.5,
+          1
+        ],
+        [
+          3310.5,
+          0
+        ]
+      ],
+      "y_type": "linear",
+      "y_coeff": [
+        -0.0024576052304356947,
+        8.13396506484066
+      ],
+      "max_y_anchor_residual": 0.0032234887314928073,
+      "coordinate_half_width_px": 40,
+      "bound_basis": "Conservative digitization envelope for glyph/stroke extent, manual trace selection, axis skew and calibration. Not a measured standard uncertainty or confidence interval."
+    },
+    "H99-F3": {
+      "id": "H99-F3",
+      "image": "huot-p4-image1.png",
+      "image_sha256": "af1474edb6ecd9d75f2a94edcd91bce255962a6e956cbfb19ff1fa106e5300d3",
+      "image_size": [
+        3332,
+        3596
+      ],
+      "coordinate_system": "native image pixels, origin top left",
+      "x_anchors": [
+        [
+          409.5,
+          0
+        ],
+        [
+          3216,
+          2000
+        ]
+      ],
+      "y_anchors": [
+        [
+          237.5,
+          0
+        ],
+        [
+          664,
+          -1
+        ],
+        [
+          1093,
+          -2
+        ],
+        [
+          1520.5,
+          -3
+        ],
+        [
+          1949.5,
+          -4
+        ],
+        [
+          2375.5,
+          -5
+        ],
+        [
+          2804,
+          -6
+        ],
+        [
+          3232,
+          -7
+        ]
+      ],
+      "y_type": "linear",
+      "y_coeff": [
+        -0.002337357923134758,
+        0.5541473176772357
+      ],
+      "max_y_anchor_residual": 0.002531953473974724,
+      "coordinate_half_width_px": 40,
+      "bound_basis": "Conservative digitization envelope for glyph/stroke extent, manual trace selection, axis skew and calibration. Not a measured standard uncertainty or confidence interval."
+    },
+    "H99-F5": {
+      "id": "H99-F5",
+      "image": "huot-p5-image1.png",
+      "image_sha256": "6aaba7c407f7f9925f4c0c43564c10da7391eb8049ec9b633dffe9ea133a0b0f",
+      "image_size": [
+        3332,
+        3639
+      ],
+      "coordinate_system": "native image pixels, origin top left",
+      "x_anchors": [
+        [
+          467.5,
+          0
+        ],
+        [
+          3284.5,
+          8
+        ]
+      ],
+      "y_anchors": [
+        [
+          48,
+          30
+        ],
+        [
+          310,
+          20
+        ],
+        [
+          754.5,
+          10
+        ],
+        [
+          2236,
+          1
+        ],
+        [
+          3271.5,
+          0.2
+        ]
+      ],
+      "y_type": "log10",
+      "y_coeff": [
+        -0.0006751687703345129,
+        1.5097597011324202
+      ],
+      "max_y_anchor_residual": 0.0005726133352601526,
+      "coordinate_half_width_px": 40,
+      "bound_basis": "Conservative digitization envelope for glyph/stroke extent, manual trace selection, axis skew and calibration. Not a measured standard uncertainty or confidence interval."
+    },
+    "S11-F2": {
+      "id": "S11-F2",
+      "image": "sabitu-p2-image1.png",
+      "image_sha256": "003a183fdeaf4fbdaf118bb374dd85fde60a9df85b1968f60c4e4739714090ef",
+      "image_size": [
+        667,
+        467
+      ],
+      "coordinate_system": "native image pixels, origin top left",
+      "x_anchors": [
+        [
+          80.5,
+          0
+        ],
+        [
+          655.5,
+          50
+        ]
+      ],
+      "y_anchors": [
+        [
+          397.5,
+          0
+        ],
+        [
+          8.5,
+          1
+        ]
+      ],
+      "y_type": "linear",
+      "y_coeff": [
+        -0.002570694087403599,
+        1.021850899742931
+      ],
+      "max_y_anchor_residual": 4.440892098500626e-16,
+      "coordinate_half_width_px": 4,
+      "bound_basis": "Conservative digitization envelope for glyph/stroke extent, manual trace selection, axis skew and calibration. Not a measured standard uncertainty or confidence interval."
+    }
+  },
+  "datasets": [
+    {
+      "dataset_id": "H99-U-ABS-673",
+      "batch_id": "B006",
+      "source_id": "S01",
+      "specimen_id": "H99-U",
+      "figure": "H99-F4",
+      "branch": "absorption",
+      "T_K": 673,
+      "digitized_samples": 13,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 4: caption filled=unmilled; hollow/plus=milled. Source pressure 1.0 MPa is retained as reported; absolute/gauge convention is unconfirmed. Initial nonzero content is preserved. wt% denominator and measurement uncertainty not stated. Trace samples are correlated and are not experimental replicates.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-U-ABS-573",
+      "batch_id": "B006",
+      "source_id": "S01",
+      "specimen_id": "H99-U",
+      "figure": "H99-F4",
+      "branch": "absorption",
+      "T_K": 573,
+      "digitized_samples": 13,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 4: caption filled=unmilled; hollow/plus=milled. Source pressure 1.0 MPa is retained as reported; absolute/gauge convention is unconfirmed. Initial nonzero content is preserved. wt% denominator and measurement uncertainty not stated. Trace samples are correlated and are not experimental replicates.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-U-ABS-423",
+      "batch_id": "B006",
+      "source_id": "S01",
+      "specimen_id": "H99-U",
+      "figure": "H99-F4",
+      "branch": "absorption",
+      "T_K": 423,
+      "digitized_samples": 13,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 4: caption filled=unmilled; hollow/plus=milled. Source pressure 1.0 MPa is retained as reported; absolute/gauge convention is unconfirmed. Initial nonzero content is preserved. wt% denominator and measurement uncertainty not stated. Trace samples are correlated and are not experimental replicates.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-M20-ABS-573",
+      "batch_id": "B006",
+      "source_id": "S01",
+      "specimen_id": "H99-M20",
+      "figure": "H99-F4",
+      "branch": "absorption",
+      "T_K": 573,
+      "digitized_samples": 16,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 4: caption filled=unmilled; hollow/plus=milled. Source pressure 1.0 MPa is retained as reported; absolute/gauge convention is unconfirmed. Initial nonzero content is preserved. wt% denominator and measurement uncertainty not stated. Trace samples are correlated and are not experimental replicates.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-M20-ABS-473",
+      "batch_id": "B006",
+      "source_id": "S01",
+      "specimen_id": "H99-M20",
+      "figure": "H99-F4",
+      "branch": "absorption",
+      "T_K": 473,
+      "digitized_samples": 13,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 4: caption filled=unmilled; hollow/plus=milled. Source pressure 1.0 MPa is retained as reported; absolute/gauge convention is unconfirmed. Initial nonzero content is preserved. wt% denominator and measurement uncertainty not stated. Trace samples are correlated and are not experimental replicates.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-M20-ABS-373",
+      "batch_id": "B006",
+      "source_id": "S01",
+      "specimen_id": "H99-M20",
+      "figure": "H99-F4",
+      "branch": "absorption",
+      "T_K": 373,
+      "digitized_samples": 13,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 4: caption filled=unmilled; hollow/plus=milled. Source pressure 1.0 MPa is retained as reported; absolute/gauge convention is unconfirmed. Initial nonzero content is preserved. wt% denominator and measurement uncertainty not stated. Trace samples are correlated and are not experimental replicates.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-U-DES-648",
+      "batch_id": "B005",
+      "source_id": "S01",
+      "specimen_id": "H99-U",
+      "figure": "H99-F3",
+      "branch": "desorption",
+      "T_K": 648,
+      "digitized_samples": 5,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 3: filled=unmilled; hollow=milled. Source vertical axis is a signed change of hydrogen content, not remaining absolute hydrogen capacity. Caption pressure 0.015 MPa conflicts with prose 0.01 MPa; no unique operating pressure selected. Overlapping traces and late merged plateaus omitted; the visible unmilled 623 K curve is incomplete.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-U-DES-623",
+      "batch_id": "B005",
+      "source_id": "S01",
+      "specimen_id": "H99-U",
+      "figure": "H99-F3",
+      "branch": "desorption",
+      "T_K": 623,
+      "digitized_samples": 8,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 3: filled=unmilled; hollow=milled. Source vertical axis is a signed change of hydrogen content, not remaining absolute hydrogen capacity. Caption pressure 0.015 MPa conflicts with prose 0.01 MPa; no unique operating pressure selected. Overlapping traces and late merged plateaus omitted; the visible unmilled 623 K curve is incomplete.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-U-DES-573",
+      "batch_id": "B005",
+      "source_id": "S01",
+      "specimen_id": "H99-U",
+      "figure": "H99-F3",
+      "branch": "desorption",
+      "T_K": 573,
+      "digitized_samples": 9,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 3: filled=unmilled; hollow=milled. Source vertical axis is a signed change of hydrogen content, not remaining absolute hydrogen capacity. Caption pressure 0.015 MPa conflicts with prose 0.01 MPa; no unique operating pressure selected. Overlapping traces and late merged plateaus omitted; the visible unmilled 623 K curve is incomplete.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-M20-DES-623",
+      "batch_id": "B005",
+      "source_id": "S01",
+      "specimen_id": "H99-M20",
+      "figure": "H99-F3",
+      "branch": "desorption",
+      "T_K": 623,
+      "digitized_samples": 6,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 3: filled=unmilled; hollow=milled. Source vertical axis is a signed change of hydrogen content, not remaining absolute hydrogen capacity. Caption pressure 0.015 MPa conflicts with prose 0.01 MPa; no unique operating pressure selected. Overlapping traces and late merged plateaus omitted; the visible unmilled 623 K curve is incomplete.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-M20-DES-573",
+      "batch_id": "B005",
+      "source_id": "S01",
+      "specimen_id": "H99-M20",
+      "figure": "H99-F3",
+      "branch": "desorption",
+      "T_K": 573,
+      "digitized_samples": 10,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 3: filled=unmilled; hollow=milled. Source vertical axis is a signed change of hydrogen content, not remaining absolute hydrogen capacity. Caption pressure 0.015 MPa conflicts with prose 0.01 MPa; no unique operating pressure selected. Overlapping traces and late merged plateaus omitted; the visible unmilled 623 K curve is incomplete.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-U-PCT-ABS",
+      "batch_id": "B004",
+      "source_id": "S01",
+      "specimen_id": "H99-U",
+      "figure": "H99-F5",
+      "branch": "absorption",
+      "T_K": 623,
+      "digitized_samples": 12,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 5: filled=unmilled, open=milled; upper-pressure branch labelled absorption and lower branch desorption from curve continuity/Section 3.2, not explicit arrow labels. Sparse selected markers, not a complete laboratory dataset. Pressure axis is logarithmic in units of 0.1 MPa; convert displayed value x 100000 to reported Pa. Absolute/gauge convention and hold criterion not stated. Unmilled desorption explicitly not equilibrated. Listed image-reading order does not reconstruct the measurement sequence or hold history.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-U-PCT-DES",
+      "batch_id": "B004",
+      "source_id": "S01",
+      "specimen_id": "H99-U",
+      "figure": "H99-F5",
+      "branch": "desorption",
+      "T_K": 623,
+      "digitized_samples": 13,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 5: filled=unmilled, open=milled; upper-pressure branch labelled absorption and lower branch desorption from curve continuity/Section 3.2, not explicit arrow labels. Sparse selected markers, not a complete laboratory dataset. Pressure axis is logarithmic in units of 0.1 MPa; convert displayed value x 100000 to reported Pa. Absolute/gauge convention and hold criterion not stated. Unmilled desorption explicitly not equilibrated. Listed image-reading order does not reconstruct the measurement sequence or hold history.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-M20-PCT-ABS",
+      "batch_id": "B004",
+      "source_id": "S01",
+      "specimen_id": "H99-M20",
+      "figure": "H99-F5",
+      "branch": "absorption",
+      "T_K": 623,
+      "digitized_samples": 7,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 5: filled=unmilled, open=milled; upper-pressure branch labelled absorption and lower branch desorption from curve continuity/Section 3.2, not explicit arrow labels. Sparse selected markers, not a complete laboratory dataset. Pressure axis is logarithmic in units of 0.1 MPa; convert displayed value x 100000 to reported Pa. Absolute/gauge convention and hold criterion not stated. Unmilled desorption explicitly not equilibrated. Listed image-reading order does not reconstruct the measurement sequence or hold history.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "H99-M20-PCT-DES",
+      "batch_id": "B004",
+      "source_id": "S01",
+      "specimen_id": "H99-M20",
+      "figure": "H99-F5",
+      "branch": "desorption",
+      "T_K": 623,
+      "digitized_samples": 12,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 5: filled=unmilled, open=milled; upper-pressure branch labelled absorption and lower branch desorption from curve continuity/Section 3.2, not explicit arrow labels. Sparse selected markers, not a complete laboratory dataset. Pressure axis is logarithmic in units of 0.1 MPa; convert displayed value x 100000 to reported Pa. Absolute/gauge convention and hold criterion not stated. Unmilled desorption explicitly not equilibrated. Listed image-reading order does not reconstruct the measurement sequence or hold history.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "S11-PURE-DES",
+      "batch_id": "B008",
+      "source_id": "S02",
+      "specimen_id": "S11-PURE",
+      "figure": "S11-F2",
+      "branch": "desorption",
+      "T_K": 673.15,
+      "digitized_samples": 13,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 2: 400 degC, N=Pm/Pop=5. Pure-MgH2 control is not assigned Huot specimen history or assumed unmilled. Additive-labelled curves are separate source specimens. Source ordinate is reacted fraction; no absolute capacity inferred. min x 60 converts to seconds. Samples along a drawn curve are correlated, not independent raw measurements; points near one are limited by plot clipping.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "S11-TiH2-DES",
+      "batch_id": "B008",
+      "source_id": "S02",
+      "specimen_id": "S11-TiH2",
+      "figure": "S11-F2",
+      "branch": "desorption",
+      "T_K": 673.15,
+      "digitized_samples": 18,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 2: 400 degC, N=Pm/Pop=5. Pure-MgH2 control is not assigned Huot specimen history or assumed unmilled. Additive-labelled curves are separate source specimens. Source ordinate is reacted fraction; no absolute capacity inferred. min x 60 converts to seconds. Samples along a drawn curve are correlated, not independent raw measurements; points near one are limited by plot clipping.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "S11-Nb2O5-DES",
+      "batch_id": "B008",
+      "source_id": "S02",
+      "specimen_id": "S11-Nb2O5",
+      "figure": "S11-F2",
+      "branch": "desorption",
+      "T_K": 673.15,
+      "digitized_samples": 14,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 2: 400 degC, N=Pm/Pop=5. Pure-MgH2 control is not assigned Huot specimen history or assumed unmilled. Additive-labelled curves are separate source specimens. Source ordinate is reacted fraction; no absolute capacity inferred. min x 60 converts to seconds. Samples along a drawn curve are correlated, not independent raw measurements; points near one are limited by plot clipping.",
+      "approval_status": "pending"
+    },
+    {
+      "dataset_id": "S11-Mg2Ni-DES",
+      "batch_id": "B008",
+      "source_id": "S02",
+      "specimen_id": "S11-Mg2Ni",
+      "figure": "S11-F2",
+      "branch": "desorption",
+      "T_K": 673.15,
+      "digitized_samples": 15,
+      "coverage": "Selected graphical samples; incomplete plotted point set; no original time sequence reconstructed for PCT",
+      "capacity_or_quantity_limit": "Figure 2: 400 degC, N=Pm/Pop=5. Pure-MgH2 control is not assigned Huot specimen history or assumed unmilled. Additive-labelled curves are separate source specimens. Source ordinate is reacted fraction; no absolute capacity inferred. min x 60 converts to seconds. Samples along a drawn curve are correlated, not independent raw measurements; points near one are limited by plot clipping.",
+      "approval_status": "pending"
+    }
+  ],
+  "method_notes": [
+    "No original numerical laboratory records were supplied. These are source-figure samples only.",
+    "Huot manual coordinate transcriptions use a conservative 40-native-pixel envelope, including marker extent and calibration/skew.",
+    "Sabitu colour-assisted tracing uses a 4-native-pixel envelope and explicitly excludes the legend rectangle.",
+    "PCT pressure calibration is logarithmic. Absolute/gauge convention is unresolved; reported_pressure_Pa is separate from pH2_Pa.",
+    "Bounds describe digitization only, are not confidence intervals and must not be treated as independent-error regression weights.",
+    "Overlap, clipping, limited time windows and absent capacity/hold metadata are retained; no synthetic endpoints added."
+  ],
+  "software": "Bundled Python 3.12; pypdf/Pillow/NumPy; Poppler for page review; source extraction only"
+}

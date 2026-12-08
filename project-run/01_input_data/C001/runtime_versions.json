@@ -1,0 +1,13 @@
+{
+  "purpose": "Input compilation, unit conversion, PDF/raster extraction and review workbook only. No material model executed.",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "pypdf": "6.21.4"
+  },
+  "workbook": "Bundled @oai/artifact-tool via CodexPrimaryRuntime v26-1110-973-0",
+  "trace_reproduction": "python scripts/compile_c001_trace.py --image-path 01_input_data/C001/evidence/performance-p9-image1.png --output-dir <separate-review-directory>",
+  "validation": "python scripts/validate_inputs.py --self-check; python scripts/verify_c001.py",
+  "approval_gate": "python scripts/validate_inputs.py --require-calculation-approval must fail while C001 is pending"
+}

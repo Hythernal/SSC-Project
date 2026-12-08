@@ -1,0 +1,23 @@
+[
+  {
+    "file": "revesz2023.pdf",
+    "url": "https://real.mtak.hu/171405/1/energies-16-01061-v2.pdf",
+    "size": 4618231,
+    "sha256": "a3eb8184c39e6e982b37387ce9dd046bc1fcff08e3cf0d21c5778d49e53acdbe",
+    "status": "downloaded"
+  },
+  {
+    "file": "paramonov2026_detailed.pdf",
+    "url": "https://real.mtak.hu/240012/1/1-s2.0-S0925838826005773-main.pdf",
+    "size": 16321315,
+    "sha256": "07b5feaf205cd0ced22f7e034e9a766de85ed474c6cc6b9a373fe530409f1eb4",
+    "status": "downloaded"
+  },
+  {
+    "file": "paramonov2026_performance.pdf",
+    "url": "https://real.mtak.hu/240014/1/1-s2.0-S223878542600788X-main.pdf",
+    "size": 12575170,
+    "sha256": "3855a8f65b3e4307d0f6fb7aca43807f8dfd7b112c3b8b89266b45b68cf8e05a",
+    "status": "downloaded"
+  }
+]

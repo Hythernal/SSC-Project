@@ -1,0 +1,63 @@
+{
+  "scope": "C002 C201-C203; thermodynamic part of C205; C204 remains pending F001",
+  "created_utc": "2026-11-13T20:42:59.849274+00:00",
+  "code_sha256": "06f6c9d57a256ed0e4cb1d28ebfc3380ca1b38766d3af8dc653e6070373cca18",
+  "reused_model_code": {
+    "path": "scripts/stage03_kinetics.py",
+    "sha256": "52e8f5609eae0a39f3d81101af78c1cf8343ac4704c29fd87c3411f159cb9873"
+  },
+  "input_files": {
+    "01_input_data/approved/C002_v1/parameters.csv": "c83143ecb33afad8f4336488ad70ffb30ff1a5d723d78bc39dd238e0985f8ffa",
+    "01_input_data/approved/C002_v1/assumptions.csv": "ea7e1bda090e6a24a973d484936c63bf4dfe23661d897f3a8146737a8acfc0db",
+    "01_input_data/approved/C002_v1/huot_observations.csv": "24099a66c1b0df62f1d8a61fc7b1899d95cb4aca741a48613ad9f18422736844",
+    "01_input_data/approved/C002_v1/external_density_context.csv": "43b98ce2864c215765714ad774759db8271def579314a435f491aeb2f52e1dd1",
+    "01_input_data/approved/C002_v1/retained_b001_context.csv": "4518cab903edba71ed08dfa3c2a64fef6a476a9c771b16635cf1ee14a340e4a0",
+    "01_input_data/approved/C002_v1/baseline.json": "c407eae19753ed9640f97e36cb607194d4aa2e01046d751550ccba31964268f8"
+  },
+  "calibration_dataset": "H99-U-DES-623 only",
+  "kinetic_fit_ids": [
+    "F001-JMAK-C1-O0",
+    "F001-CV3-C1-O0",
+    "F001-CVD3-C1-O0",
+    "F001-JMAK-C1-O1",
+    "F001-CV3-C1-O1",
+    "F001-CVD3-C1-O1",
+    "F001-JMAK-C2-O0",
+    "F001-CV3-C2-O0",
+    "F001-CVD3-C2-O0",
+    "F001-JMAK-C2-O1",
+    "F001-CV3-C2-O1",
+    "F001-CVD3-C2-O1"
+  ],
+  "fitted_parameter_adoption": false,
+  "physical_model_status": "Elastic PCT scenarios computed; no density-dependent kinetic prediction run",
+  "runtime": {
+    "Python": "3.12.14",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "reportlab": "4.4.9",
+    "pypdf": "6.21.4"
+  },
+  "output_files": {
+    "results/C002_reference/kinetic_fits.csv": "c038f21f2cb01bb6464461c2fde5376bfee8c8e04315a2a78877f36eb9781e71",
+    "results/C002_reference/kinetic_residuals.csv": "430923c29fb7ad3c47a9a189c3b1dd027eda057ef94a1a5e3d78cc0c28a8f7ba",
+    "results/C002_reference/kinetic_raster_stress.csv": "c082aeb155d2c4d411ee0398cef5fab84ca928fad07f70a9df805223ddefd9c9",
+    "results/C002_reference/derived_phase_properties.csv": "c8c9bbf10587cb57d36c35b35b1bd252e6d769b64d6f898cb6f458365b2716bc",
+    "results/C002_reference/reference_PCT.csv": "d6525de0dabf1d6dbabb53cbf247cfedcec4d5d4a78a48a5f0bfec2c4ae6a956",
+    "results/C002_reference/thermo_scenarios.csv": "0d85f4ee8d7c94c1337470e39d953d88c5fe7d6fb52f419e4f4773a9583cf7f4",
+    "results/C002_reference/predicted_PCT.csv": "dd1b96e9a972c22c884906b0e4bad8bfffd1e954455318743c034aaf989890b4",
+    "results/C002_reference/PCT_comparison.csv": "861ccec403b1c3965fcd83f7c7ba69753c63d140918420634c8680264739c227",
+    "results/C002_reference/summary.json": "a4590d7eabd6e0b2cf2ccc57e15e1b1645478fe1ae8677409cd9d21741d2bd38",
+    "figures/C002_reference/01_measured_kinetics.png": "dc9f7a9e7677369e292bb9f4c94714a1fa0eff021e7a598c25023c2753fb0577",
+    "figures/C002_reference/01_measured_kinetics.svg": "2a8b509d236a0f599ae8d537667405b1fd5a382b34c649831ae861061dbef742",
+    "figures/C002_reference/02_reference_fits.png": "3df45a98fb6327f0dc2981665c2044fd9b2d8c3c4790535975450c829d56b746",
+    "figures/C002_reference/02_reference_fits.svg": "f7d1f65dc884e69a9c08330cd89d2cbeee1d99ac90e156c1891a2280acfbbb76",
+    "figures/C002_reference/03_reference_thermodynamics.png": "a5d158a566789271ada2e4760be98b0274a8ad8355484100445cbd61bff46662",
+    "figures/C002_reference/03_reference_thermodynamics.svg": "ae37df06a7fafe8c16c5d88d40353ab2cca1622c422a83fc43654df6496d7417",
+    "figures/C002_reference/04_defect_PCT_predictions.png": "0af22f2fbc15b92cd0892a0dfb2a96f75703eeac665355f4efd5c0064ab68cb1",
+    "figures/C002_reference/04_defect_PCT_predictions.svg": "c51604330f4f475a2dac9c4ca4092eb082785c88f8d793cee2ef94f31b4c434d",
+    "figures/C002_reference/05_defect_energy_sensitivity.png": "a342257da6e74d828977fa2726671b4a21c53bcfa77caebe4c78ef9aa7f25bcf",
+    "figures/C002_reference/05_defect_energy_sensitivity.svg": "24877759677381aa0f789b89c54438d33e067c5092a67430a131510a133d205e"
+  }
+}

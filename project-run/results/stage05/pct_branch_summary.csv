@@ -1,0 +1,5 @@
+﻿dataset_id,T_K,sample_count,duplicate_content_extra_points,content_min_source_wt_percent,content_max_source_wt_percent,reported_pressure_min_Pa,reported_pressure_max_Pa,equilibrium_status,pressure_reference
+H99-M20-PCT-ABS,623.0,7,0,0.1068286,6.9835346,589985.52,995865.86,Observed source branch; point-level equilibration history unavailable,Unconfirmed absolute/gauge; reported axis retained
+H99-M20-PCT-DES,623.0,12,2,0.18232766,7.0779084,59723.269,514055.38,Observed source branch; point-level equilibration history unavailable,Unconfirmed absolute/gauge; reported axis retained
+H99-U-PCT-ABS,623.0,12,0,0.20120243,6.7255795,596113.16,978863.0,Observed source branch; point-level equilibration history unavailable,Unconfirmed absolute/gauge; reported axis retained
+H99-U-PCT-DES,623.0,13,0,0.55982296,7.0842,100809.87,359292.5,Unmilled desorption explicitly not equilibrated,Unconfirmed absolute/gauge; reported axis retained

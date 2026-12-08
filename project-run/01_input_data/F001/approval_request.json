@@ -1,0 +1,72 @@
+{
+  "batch_id": "F001",
+  "version": 1,
+  "status": "pending",
+  "prepared_on_local": "2026-11-13T21:40:12+01:00",
+  "proposed_input_ids": [
+    "F001-JMAK-C1-O0::nominal",
+    "F001-JMAK-C1-O0::time-1_ordinate-1",
+    "F001-JMAK-C1-O0::time-1_ordinate+0",
+    "F001-JMAK-C1-O0::time-1_ordinate+1",
+    "F001-JMAK-C1-O0::time+0_ordinate-1",
+    "F001-JMAK-C1-O0::time+0_ordinate+1",
+    "F001-JMAK-C1-O0::time+1_ordinate-1",
+    "F001-JMAK-C1-O0::time+1_ordinate+0",
+    "F001-JMAK-C1-O0::time+1_ordinate+1",
+    "F001-JMAK-C1-O1::nominal",
+    "F001-JMAK-C1-O1::time-1_ordinate-1",
+    "F001-JMAK-C1-O1::time-1_ordinate+0",
+    "F001-JMAK-C1-O1::time-1_ordinate+1",
+    "F001-JMAK-C1-O1::time+0_ordinate-1",
+    "F001-JMAK-C1-O1::time+0_ordinate+1",
+    "F001-JMAK-C1-O1::time+1_ordinate-1",
+    "F001-JMAK-C1-O1::time+1_ordinate+0",
+    "F001-JMAK-C1-O1::time+1_ordinate+1",
+    "F001-JMAK-C2-O0::nominal",
+    "F001-JMAK-C2-O0::time-1_ordinate-1",
+    "F001-JMAK-C2-O0::time-1_ordinate+0",
+    "F001-JMAK-C2-O0::time-1_ordinate+1",
+    "F001-JMAK-C2-O0::time+0_ordinate-1",
+    "F001-JMAK-C2-O0::time+0_ordinate+1",
+    "F001-JMAK-C2-O0::time+1_ordinate-1",
+    "F001-JMAK-C2-O0::time+1_ordinate+0",
+    "F001-JMAK-C2-O0::time+1_ordinate+1",
+    "F001-JMAK-C2-O1::nominal",
+    "F001-JMAK-C2-O1::time-1_ordinate-1",
+    "F001-JMAK-C2-O1::time-1_ordinate+0",
+    "F001-JMAK-C2-O1::time-1_ordinate+1",
+    "F001-JMAK-C2-O1::time+0_ordinate-1",
+    "F001-JMAK-C2-O1::time+0_ordinate+1",
+    "F001-JMAK-C2-O1::time+1_ordinate-1",
+    "F001-JMAK-C2-O1::time+1_ordinate+0",
+    "F001-JMAK-C2-O1::time+1_ordinate+1"
+  ],
+  "nominal_fit_ids": [
+    "F001-JMAK-C1-O0",
+    "F001-JMAK-C1-O1",
+    "F001-JMAK-C2-O0",
+    "F001-JMAK-C2-O1"
+  ],
+  "joint_vectors": 36,
+  "calculations": [
+    "C204",
+    "C205 kinetic comparison"
+  ],
+  "scope": "Adopt four nominal JMAK endpoint/offset reference fits plus 32 paired raster-stress fits as conditional apparent-rate inputs. CV3/CVD3 are not adopted. Explicitly label extrapolation beyond 400-1950 s and retain all C002 limits.",
+  "C002_approved_baseline_sha256": "c407eae19753ed9640f97e36cb607194d4aa2e01046d751550ccba31964268f8",
+  "files": {
+    "fitted_parameters.csv": "3d782a714dbff9a98353300b0f9a98a7597fce29453291d5e0270cbca48d1666",
+    "review.md": "5217d7a5b51d1533745f97f481fff3301b0cd2d1016c9d04c52018316ed85cad"
+  },
+  "source_results": {
+    "kinetic_fits.csv": "c038f21f2cb01bb6464461c2fde5376bfee8c8e04315a2a78877f36eb9781e71",
+    "kinetic_raster_stress.csv": "c082aeb155d2c4d411ee0398cef5fab84ca928fad07f70a9df805223ddefd9c9",
+    "kinetic_residuals.csv": "430923c29fb7ad3c47a9a189c3b1dd027eda057ef94a1a5e3d78cc0c28a8f7ba"
+  },
+  "decision": null,
+  "verification_at_review": {
+    "status": "PASS",
+    "checks": 21,
+    "sha256": "59206cb6dd132ecc286da316428c35f9d295416061a895e54f9cff533d4dc0be"
+  }
+}

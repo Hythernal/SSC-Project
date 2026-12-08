@@ -1,0 +1,57 @@
+{
+  "source_doi": "10.1038/srep37335",
+  "source_figure": "4a, PDF page 6",
+  "source_image_size_px": [
+    1575,
+    1284
+  ],
+  "source_figure_sha256": "1c185fd138bb08e5c808943a3a341e3b46876ea59d6b65ba59367ec4a2842217",
+  "branch": "desorption",
+  "material_state": "25 h reactive ball milling with Ni balls; Ni-containing MgH2",
+  "temperature_selection": "275-350 C matches the four-temperature interval displayed in source Fig. 4d; 250 C is not fitted",
+  "capacity_selection": "approximately 2.0 wt% on the lower plateau of each temperature loop",
+  "axis_calibration": {
+    "y_px": [
+      418.0,
+      252.0,
+      85.0
+    ],
+    "log10_P_mbar": [
+      2.0,
+      3.0,
+      4.0
+    ],
+    "slope": -0.0060059879519521,
+    "intercept": 4.511506967907945
+  },
+  "reading_y_px": [
+    269.0,
+    215.5,
+    167.0,
+    124.5
+  ],
+  "reading_sensitivity_px": 3.0,
+  "pressure_reference_bar": 1.0,
+  "fugacity_treatment": "pressure approximation, no equation-of-state correction",
+  "fit_x": "1000/T, with T in K",
+  "fit_y": "ln(P_des/1 bar)",
+  "slope": -9.115246763861354,
+  "intercept": 16.397399483953077,
+  "R_J_mol_K": 8.31446261815324,
+  "H_des_kJ_mol_H2": 75.78837847336753,
+  "S_des_J_mol_H2_K": 136.3355650442531,
+  "R_squared": 0.9998263382249395,
+  "source_reported_H_des_kJ_mol": 75.66,
+  "difference_from_source_percent": 0.16967813027694062,
+  "bounded_reading_sensitivity": {
+    "H_des_kJ_mol": [
+      72.02407976000714,
+      79.55267718672786
+    ],
+    "S_des_J_mol_K": [
+      129.893312578282,
+      142.77781751022405
+    ],
+    "interpretation": "16 independent corner perturbations; excludes calibration/experimental/systematic uncertainty"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "checks": {
+    "explicit_approved_scope": true,
+    "approved_baseline_unchanged": true,
+    "all_dependencies_approved": true,
+    "all_output_hashes": true,
+    "no_new_D_or_fit_coefficient_adoption": true,
+    "eight_distinct_phase_specific_states": true,
+    "independent_Decimal_spacing_and_SI_units": true,
+    "PCT_counts": true,
+    "independent_log_interpolation_no_extrapolation": true,
+    "original_pressure_axis_units": true,
+    "vertical_points_retained_not_averaged": true,
+    "density_capacity_counterexample_preserved": true,
+    "hypotheses_use_required_categories": true,
+    "no_thermodynamic_fit_or_response_regression": true
+  },
+  "errors": [],
+  "max_log_interpolation_relative_error": 2.421565013724714e-15,
+  "interpretation": "Numerical and provenance checks only; geometric spacing is not a measured transport distance, and observed PCT is not an equilibrium thermodynamic fit"
+}

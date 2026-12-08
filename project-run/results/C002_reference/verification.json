@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-13T20:44:14.499686+00:00",
+  "checks": {
+    "C002_approval_gate": true,
+    "approved_input_hashes_match": true,
+    "code_and_result_hashes_match": true,
+    "12_fits_use_only_unmilled_623K": true,
+    "positive_rates_and_exponents": true,
+    "fit_solver_success_and_refinement": true,
+    "raster_stresses_not_statistical_CI": true,
+    "78_states_are_approved_one_factor_variations": true,
+    "zero_density_energy_limit": true,
+    "reference_state_gives_zero_correction": true,
+    "core_cutoff_domains_valid": true,
+    "all_predicted_pressures_positive": true,
+    "no_unapproved_fitted_parameter_adoption": true,
+    "fit_predictions_satisfy_independent_model_equations": true,
+    "SSE_matches_original_scale_residuals": true,
+    "VRH_matches_independent_hexagonal_formula": true,
+    "elastic_bounds_and_positive_volumes": true,
+    "pressure_shift_obeys_approved_free_energy_relation": true,
+    "gas_chemical_potential_units_and_log_relation": true,
+    "comparison_withholds_milled_and_does_not_extrapolate": true,
+    "desorption_direction_on_modelled_PCT_domain": true
+  },
+  "maximum_model_identity_error": 4.440892098500626e-16,
+  "maximum_SSE_reconstruction_error": 1.7763568394002505e-15,
+  "maximum_pressure_log_identity_error": 1.6154612370034016e-16,
+  "minimum_desorption_log_overdrive_on_modelled_domain": 1.7811590236778507,
+  "limitations": "Numerical/traceability checks do not validate assumed defect densities, equilibrium proxy, capacity endpoints or kinetic mechanism. No kinetic density predictions have been generated before F001."
+}

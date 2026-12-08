@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "xlsx_sha256": "b4a2d49db3d5ab6ac56c589aca1e957964977b70f03b5cbbbb014c237bd42e65",
+  "reviewed_sheets": [
+    "Review",
+    "Inputs",
+    "Sources"
+  ],
+  "reviewed_regions": [
+    "Review A2:C27",
+    "Inputs A1:H7, I2:O6, A17:H40",
+    "Sources A1:F6"
+  ],
+  "description": "Artifact-tool render inspected: all key scalar/grid values, provenance, limits and statuses legible; formula counts tested by changing and restoring one status.",
+  "reviewed_utc": "2026-11-13T20:14:38.021166+00:00"
+}

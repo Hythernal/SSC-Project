@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "checked_on_local": "2026-11-13T22:39:34+01:00",
+  "checks": {
+    "approval_validator": true,
+    "exact_C001_approved_set": true,
+    "original_approved_baseline_preserved": true,
+    "no_new_approved_inputs": true,
+    "stage3_output_and_code_hashes": true,
+    "remaining_output_and_code_hashes": true,
+    "prior_numerical_verification_passes": true,
+    "input_dependencies_match_approval": true,
+    "no_fit_to_physical_input_adoption": true,
+    "no_unapproved_transport_prediction": true,
+    "independent_spacing_identity": true,
+    "six_explicit_hypotheses": true,
+    "O1_through_O10_accounted_for": true,
+    "report_has_expected_pages_and_core_content": true,
+    "all_final_report_pages_visually_reviewed": true,
+    "source_library_hashes": true,
+    "execution_policy_recorded": true,
+    "report_sources_not_turned_into_new_numerical_benchmark": true,
+    "final_navigation_links_exist": true
+  },
+  "errors": [],
+  "broken_links": [],
+  "completed_calculations": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "completed_scope": "C001 v1 reduced calculation and assessment package",
+  "deferred_or_excluded": [
+    "Quantitative D(T) and defect-response law",
+    "Trapping",
+    "Spatial diffusion/moving-front solver",
+    "Equilibrium thermodynamic and hysteresis fitting",
+    "Original four-defect nine-state matrix"
+  ],
+  "fitted_parameters_remain_results": true,
+  "new_scientific_inputs": 0,
+  "new_approval_requests_required_for_this_run": 0,
+  "report_pages": 11,
+  "original_source_measurement_uncertainty": "Unavailable where documented; not replaced by raster or numerical uncertainty",
+  "numerical_verification_limits": "No conservation/analytical-diffusion or equilibrium-response-control verification claimed for unimplemented models"
+}

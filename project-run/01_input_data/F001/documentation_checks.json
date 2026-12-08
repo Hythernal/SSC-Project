@@ -1,0 +1,20 @@
+{
+  "status": "F001_APPROVED_VERIFIED",
+  "fitted_parameter_adoption_allowed": true,
+  "checks": {
+    "explicit_exact_versioned_approval": true,
+    "reject_pending_wrong_version_or_scope": true,
+    "frozen_F001_review_and_results": true,
+    "36_unique_joint_vectors": true,
+    "four_nominal_plus_32_paired_raster": true,
+    "approved_values_preserve_paired_results": true,
+    "approved_baseline_matches_decision_and_csv": true,
+    "C002_baseline_unchanged_and_approved": true,
+    "decision_log_matches": true,
+    "only_JMAK_and_positive_parameters": true,
+    "extrapolation_and_scope_explicit": true
+  },
+  "joint_vectors": 36,
+  "decision_text": "Approve F001 v1 with the documented limits",
+  "checked_utc": "2026-11-13T21:36:09.172375+00:00"
+}

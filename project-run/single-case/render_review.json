@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "80b2c4509eca49fb7e39fb537adbad1cbc95ff6d6fc2f9ac41937db63578eb3d",
+  "reviewed_pages": [
+    1,
+    2
+  ],
+  "method": "Rendered both pages with bundled Poppler at 100 dpi and visually inspected images",
+  "observations": "All text, graph, legend, table and footers readable; no clipping or overlap",
+  "reviewed_utc": "2026-11-12T10:20:22.387401+00:00"
+}

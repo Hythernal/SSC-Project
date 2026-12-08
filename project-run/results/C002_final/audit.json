@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-13T21:39:30.586156+00:00",
+  "checks": {
+    "C002_approved": true,
+    "F001_approved": true,
+    "numerical_checks_pass": true,
+    "result_code_inputs_and_outputs_unchanged": true,
+    "figure_code_inputs_and_outputs_unchanged": true,
+    "report_code_inputs_and_pdf_unchanged": true,
+    "all_ten_pages_visually_reviewed": true,
+    "report_core_results_and_limits": true,
+    "no_pending_gate_for_present_scope": true,
+    "adopted_fit_ids_exact": true,
+    "navigation_links_exist": true
+  },
+  "failed": [],
+  "broken_links": [],
+  "completed_calculations": [
+    "C201",
+    "C202",
+    "C203",
+    "C204",
+    "C205",
+    "C206"
+  ],
+  "completion_scope": "Approved reduced conditional model; not original four-defect/spatial/hysteresis scope",
+  "new_scientific_inputs_after_F001": 0,
+  "adopted_joint_vectors": 36,
+  "kinetic_parameter_states": 3240,
+  "thermodynamic_parameter_states": 78,
+  "report_pages": 10,
+  "scientific_claim_limits": [
+    "Unknown Huot dislocation densities",
+    "Assumed reference capacity/offset",
+    "Early and mapped-clock extrapolation",
+    "Original measurement uncertainties unavailable",
+    "Single-temperature absorption equilibrium proxy; nonequilibrated unmilled desorption",
+    "Independent kinetic and energy closures, not microscopic causality"
+  ],
+  "deferred_or_excluded": [
+    "Intrinsic D(T)",
+    "Trapping",
+    "Spatial/front model",
+    "New deltaH/deltaS",
+    "Quantitative hysteresis",
+    "Causal density-rate identification"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "pdf_sha256": "cc0b0937fd3d9dca3dfb32a71d654be34b537bdff62a3d9243ce0d6d0a4fb5df",
+  "report_pages": 6,
+  "report_code_sha256": "5f3b6889b850fb5507cf844eac871bdcaab5e8fb823b690664bbd26dd67103a0",
+  "source_summary_sha256": "a4590d7eabd6e0b2cf2ccc57e15e1b1645478fe1ae8677409cd9d21741d2bd38",
+  "source_verification_sha256": "59206cb6dd132ecc286da316428c35f9d295416061a895e54f9cff533d4dc0be",
+  "extra_figure_hashes": {
+    "06_PCT_comparison_residuals.png": "57e413611580a9ddb9fc81967f1d28089eb20819be0fdbec1bca278a74303279",
+    "06_PCT_comparison_residuals.svg": "7d639bd47deb596507720de129b2c65f4bb1c374a6cad2ea9b7a5e6c1288860c"
+  },
+  "F001_status": "pending",
+  "kinetic_density_predictions_run": false
+}

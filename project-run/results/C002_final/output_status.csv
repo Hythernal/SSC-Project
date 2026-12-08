@@ -1,0 +1,11 @@
+﻿output_id,status,scope
+O1,Complete qualitative context,"hcp Mg and rutile MgH2, phase-specific dislocation picture"
+O2,Complete qualitative context,Dislocation line density/character and competing roles; no fictitious point-defect populations
+O3,Complete,C002 and F001 exact approved baselines and provenance
+O4,Deferred,No intrinsic D(T) or atomic diffusivity claimed
+O5,Complete conditional,Dislocation density and approved parameter variations
+O6,Excluded,No trapping model in the approved reduced calculation
+O7,Excluded,No spatial moving-front solver in the approved reduced calculation
+O8,Complete conditional,"Reference fits, approved kinetic scenarios, extrapolation and held-out comparison"
+O9,Complete conditional,Single-temperature PCT/gas chemical potential and elastic energy shifts; no new deltaH/deltaS
+O10,Complete within reduced model,Hypothesis classification and qualified processing/measurement design

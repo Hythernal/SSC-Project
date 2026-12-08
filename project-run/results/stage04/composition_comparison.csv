@@ -1,0 +1,4 @@
+﻿composition,as_milled_rho_m_inverse_squared,spacing_nm,absorbed_at_100_s_source_wt_percent,desorbed_at_200_s_source_wt_percent,density_input_id,absorption_input_id,desorption_input_id,comparability
+FeTiH,1.17e+16,9.245003270420485,1.4,0.32,P26-F-AM-RHO,P26-F-ABS-100S,P26-F-DES-200S,Different catalysts; structural and kinetic states not simultaneous; exact mass basis and cycle uncertain; no causal regression or rho-to-rate/D law
+FeTiH/rGO,1.35e+16,8.606629658238704,1.49,0.39,P26-R-AM-RHO,P26-R-ABS-100S,P26-R-DES-200S,Different catalysts; structural and kinetic states not simultaneous; exact mass basis and cycle uncertain; no causal regression or rho-to-rate/D law
+FeTiH/GO,9800000000000000.0,10.101525445522107,1.89,1.38,P26-G-AM-RHO,P26-G-ABS-100S,P26-G-DES-200S,Different catalysts; structural and kinetic states not simultaneous; exact mass basis and cycle uncertain; no causal regression or rho-to-rate/D law

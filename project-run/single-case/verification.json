@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checks": {
+    "approval_gate_passed": true,
+    "exactly_one_study_temperature_branch": true,
+    "two_specimen_conditions_29_samples": true,
+    "all_selected_records_approved": true,
+    "reported_pressure_not_relabelled_absolute": true,
+    "first_nonzero_content_preserved": true,
+    "output_sample_fields_identical_to_approved": true,
+    "no_physical_forward_prediction": true,
+    "independent_bracket_interpolation_agrees": true,
+    "matches_previous_C01_values": true,
+    "positive_differences_under_recorded_raster_stresses": true,
+    "two_page_report": true
+  },
+  "maximum_interpolation_arithmetic_error": 0.0,
+  "visual_review_record": "render_review.json is recorded separately after rendering",
+  "limits": "Raster stress is not measurement confidence; no unimplemented physical-model validation claimed"
+}

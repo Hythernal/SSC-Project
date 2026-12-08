@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "cc0b0937fd3d9dca3dfb32a71d654be34b537bdff62a3d9243ce0d6d0a4fb5df",
+  "reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "method": "All six pages rendered with bundled Poppler at 100 dpi and visually inspected",
+  "observations": "Text, tables, plot legends and footers legible; no overlap or clipping. Standalone high-resolution PNG and SVG figures are also supplied.",
+  "reviewed_utc": "2026-11-13T20:44:20.363327+00:00"
+}

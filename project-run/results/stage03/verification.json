@@ -1,0 +1,31 @@
+{
+  "stage": 3,
+  "status": "PASS",
+  "checks": {
+    "output_artifact_hashes": true,
+    "explicit_C001_approval": true,
+    "approved_baseline_unchanged": true,
+    "canonical_input_files_unchanged": true,
+    "only_approved_dependencies_used": true,
+    "stage_scope_only_C01_C02": true,
+    "expected_result_coverage": true,
+    "CV3_equation_inverse": true,
+    "CVD3_equation_inverse": true,
+    "CVD3_independent_root_agreement": true,
+    "noiseless_JMAK_parameter_recovery": true,
+    "positive_parameters_and_solver_success": true,
+    "solver_refinement_agreement": true,
+    "JMAK_multistart_agreement": true,
+    "all_raster_stress_fits_converged": true,
+    "fractions_bounded_monotone_and_zero_origin": true,
+    "nominal_predictions_satisfy_declared_equations": true,
+    "residual_SSE_reconstruction": true,
+    "thresholds_fixed_times_and_SI_conversions": true,
+    "no_observed_points_clipped_at_conversion_one": true,
+    "fitting_script_matches_manifest": true
+  },
+  "errors": [],
+  "max_CVD3_independent_root_error": 4.246603069191224e-15,
+  "max_solver_refinement_difference_wt_percentage_points": 9.367816078409419e-08,
+  "interpretation": "Numerical/provenance checks; global model adequacy remains limited by systematic residuals and missing measurement uncertainty"
+}

@@ -1,0 +1,11 @@
+﻿output_id,status,scope_or_limit
+O1,Complete as narrowed,Cited phase and transport context; no atomic-coordinate reconstruction.
+O2,Complete as narrowed,Dislocation context; numerical point-defect chemistry excluded.
+O3,Complete,"Approved input package, provenance, compatibility and uncertainty records."
+O4,Deferred,No compatible calibrated D(T) or density-response relation.
+O5,Complete as narrowed,One-defect descriptors and non-identifiability assessment.
+O6,Excluded,No supported MgH2 trap-input set adopted.
+O7,Excluded,No spatial moving-front solver implemented or claimed verified.
+O8,Complete with limits,Measured comparisons and descriptive fits; mechanistic mismatches retained.
+O9,Complete as control,Observed PCT comparison; thermodynamic fitting remains deferred.
+O10,Complete as narrowed,"Hypotheses, processing proposal and qualitative benchmark."

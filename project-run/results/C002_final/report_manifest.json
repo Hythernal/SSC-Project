@@ -1,0 +1,16 @@
+{
+  "pdf_sha256": "df810578052133306972c0563aa2da0318ed32512e9dfef6aeb74fb9a91076fe",
+  "report_pages": 10,
+  "report_code_sha256": "34761d168d152007ec29e1707adbe297f0ec511008f3288d2bb1f13df9ce6836",
+  "input_hashes": {
+    "results/C002_final/summary.json": "10b1b2c6a43479c09094a485b2c4749a5346b810b0ccae08990f5eac8987b04b",
+    "results/C002_final/verification.json": "8a268172c53ca8611d1d011c560fe31c8761ab555987ef70cc29bb28f4a82287",
+    "results/C002_reference/summary.json": "a4590d7eabd6e0b2cf2ccc57e15e1b1645478fe1ae8677409cd9d21741d2bd38",
+    "results/C002_reference/verification.json": "59206cb6dd132ecc286da316428c35f9d295416061a895e54f9cff533d4dc0be",
+    "results/C002_final/hypotheses.csv": "76df9cb8ef620f23292f992265a9ad1ecb8869127e7ff6ba2b6ee195fe04b0fd",
+    "results/C002_final/output_status.csv": "17df4c6fcc5fdc8dea3deef9e0589347b18aaa349e39e1eec67a67fc6bf48ae4"
+  },
+  "F001_status": "approved",
+  "kinetic_density_predictions_run": true,
+  "report_scope": "Complete C201-C206 reduced conditional model; O4 deferred and O6/O7 excluded"
+}

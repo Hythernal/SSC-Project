@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "pdf_sha256": "df810578052133306972c0563aa2da0318ed32512e9dfef6aeb74fb9a91076fe",
+  "reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "reviewed_utc": "2026-11-13T21:39:00.736071+00:00",
+  "method": "Rendered all ten pages with Poppler at 100 dpi and inspected every PNG through view_image; original new figures separately inspected at full resolution",
+  "findings": "Legible text/graphs/tables; no clipping, overlaps, missing content or blank spill pages. Equations and data labels retained; early/mapped extrapolation and scenario-versus-uncertainty limits visible.",
+  "rendered_page_hashes": {
+    "page-01.png": "dc3b8b7a1976684e9b1b467b7487e506d356197e6115bd62171cf1fdf8503755",
+    "page-02.png": "827e43e8c0d3e1e0959c42f7b52d5d29543db818e5f610f7c012b2317cbefa98",
+    "page-03.png": "6d1f42427c849fd585bfaaa01272fe5167aa7c23a1a45b5dd8124f6b012bf871",
+    "page-04.png": "911ed959d129830175a4fbad383c7722115f2392ecc36d3b59f86d8f7ebc98b2",
+    "page-05.png": "ad9307de9dbae20ded7ea07fe932583b74cc77be1b7c0d5e9927c1d02fd02728",
+    "page-06.png": "06f5853066e18ba36338bec97649e780f85d9cfcecc56c60558df5631e0bccaf",
+    "page-07.png": "7d5c26ed5e8b238739c02da6a45ba8b4b02e652fec9bef5180b51065c6ff3698",
+    "page-08.png": "51d552c3aa358aaf86d05fea2cdd818c554549347537d4eefff404bbde2995bc",
+    "page-09.png": "5c781118a9a8e8e2354de5a9762de8ee6009fec5f9012a4e2002c73f1ce75692",
+    "page-10.png": "5cbd3a5898ed34c4202f052c0637f9b12a4dec15f70dee3f82a6b2270975df7f"
+  },
+  "new_figure_reviewed": [
+    "07_kinetic_density_families",
+    "08_kinetic_parameter_sensitivity",
+    "09_validation_and_required_response"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "case": "Huot 1999 Figure 4 absorption at 573 K",
+  "scope_authority": "User single-case request; scientific subset of approved C001 v1 C01/A05, original B001 processing metadata",
+  "created_utc": "2026-11-12T10:19:46.311385+00:00",
+  "source_ids": [
+    "S01"
+  ],
+  "observation_input_ids": [
+    "H99-U-ABS-573-001",
+    "H99-U-ABS-573-002",
+    "H99-U-ABS-573-003",
+    "H99-U-ABS-573-004",
+    "H99-U-ABS-573-005",
+    "H99-U-ABS-573-006",
+    "H99-U-ABS-573-007",
+    "H99-U-ABS-573-008",
+    "H99-U-ABS-573-009",
+    "H99-U-ABS-573-010",
+    "H99-U-ABS-573-011",
+    "H99-U-ABS-573-012",
+    "H99-U-ABS-573-013",
+    "H99-M20-ABS-573-001",
+    "H99-M20-ABS-573-002",
+    "H99-M20-ABS-573-003",
+    "H99-M20-ABS-573-004",
+    "H99-M20-ABS-573-005",
+    "H99-M20-ABS-573-006",
+    "H99-M20-ABS-573-007",
+    "H99-M20-ABS-573-008",
+    "H99-M20-ABS-573-009",
+    "H99-M20-ABS-573-010",
+    "H99-M20-ABS-573-011",
+    "H99-M20-ABS-573-012",
+    "H99-M20-ABS-573-013",
+    "H99-M20-ABS-573-014",
+    "H99-M20-ABS-573-015",
+    "H99-M20-ABS-573-016"
+  ],
+  "processing_input_ids": [
+    "P-H99-MILL-T"
+  ],
+  "new_scientific_inputs": 0,
+  "new_physical_forward_predictions": 0,
+  "conditions": {
+    "T_K": 573,
+    "reported_pressure_Pa": 1000000,
+    "pressure_reference": "unconfirmed absolute/gauge",
+    "capacity_basis": "source wt%; denominator unconfirmed"
+  },
+  "calculation": "Linear interpolation only at approved A05 times; no Huot kinetic fit or dislocation response law",
+  "inputs": [
+    {
+      "relative_path": "01_input_data/approved/observations.csv",
+      "sha256": "33c19b697cf2f0a3025d6e9c1e9cdbfba588e5598290210153fdbfde06725a89"
+    },
+    {
+      "relative_path": "01_input_data/approved/parameters.csv",
+      "sha256": "5d91aa2fa479900dea5c556d085718d7c4cc5137508b1ad0f024613f4b1d3f89"
+    },
+    {
+      "relative_path": "01_input_data/approved/assumptions.csv",
+      "sha256": "f1eb59eb200c1d759a949728b02b01ee2b7bfb945c82950584b025c3c48b0e3d"
+    },
+    {
+      "relative_path": "01_input_data/approved/baseline_C001_v1.json",
+      "sha256": "e77db0f4f659b4d297ecd94c33c972a67e4b2559f448221a8b786e5d28040044"
+    },
+    {
+      "relative_path": "01_input_data/consolidated_review.json",
+      "sha256": "3b911148f2205c49377301a0878d24ad269c49ffad274b201812785034c48808"
+    },
+    {
+      "relative_path": "scripts/single_case_huot.py",
+      "sha256": "e11913a39a8809c918c2a304e80933e047ddfabe810ec60b20816a7bf8255b7f"
+    }
+  ],
+  "outputs": [
+    {
+      "relative_path": "selected_observations.csv",
+      "sha256": "21e3e6d39d51f9a2d2adb1b785fa26deef353a18165524e67ecfdb1de555b399"
+    },
+    {
+      "relative_path": "selected_processing_metadata.csv",
+      "sha256": "15ecb158dc5c280a6aacd24af737ccfa0a71b8a42549f9fca248254bbeb578b9"
+    },
+    {
+      "relative_path": "comparison.csv",
+      "sha256": "2eb35276ab60ade29856ab75a08096fdaf2a6159334a65b89afa8697c25a67b2"
+    },
+    {
+      "relative_path": "huot_absorption.png",
+      "sha256": "df3b4b56acac1c3bcdcc7706c7af62ca22e78f26c68efe5484a4c2443b225cf1"
+    },
+    {
+      "relative_path": "huot_absorption.svg",
+      "sha256": "28248aefd918af27022362e745f66cbeb40e00be2f8a95dd3651540d7aeb60b7"
+    },
+    {
+      "relative_path": "report.pdf",
+      "sha256": "80b2c4509eca49fb7e39fb537adbad1cbc95ff6d6fc2f9ac41937db63578eb3d"
+    },
+    {
+      "relative_path": "report.md",
+      "sha256": "756b11b090d2cba2b177a0e889d994c9821bd9d03847cc15727b627842012b8b"
+    },
+    {
+      "relative_path": "plan.md",
+      "sha256": "09e8db102fddf0e79222f4070fbbb6605caa84ba7f66974b328690a852eef85d"
+    },
+    {
+      "relative_path": "verification.json",
+      "sha256": "4fdddc424589489c0ecd8103fcb31646e77da679c4bcbc5441e61b2695074a0b"
+    }
+  ],
+  "reproduction": "python -B scripts/single_case_huot.py; then render and visually inspect report.pdf; record render_review.json; run historical package audit to refresh whole-tree manifest"
+}

@@ -1,0 +1,11 @@
+﻿requirement_id,input,availability,proposed_resolution,affects,limit
+R01,Huot measured kinetic/PCT observations,available,"87 approved digitized samples, including 44 PCT and 43 time-series samples",C201-C205,Original laboratory points not available; digitization is documented.
+R02,Exact Huot pressure/capacity/hold conventions,partly available,"Explicit pressure and capacity/endpoint scenarios A11-A14,A19-A22",C201-C204,No new measured hold history or mass denominator supplied.
+R03,Matched Huot dislocation densities,not available,A01-A03 are proposed assumptions; eight external phase-labelled densities are context,C203-C205,Actual Huot density cannot be inferred from milling time or fitted K.
+R04,Phase-specific elasticity and lattice dimensions,available from external references,"11 proposed literature-parameter inputs from S15,S16 plus explicit candidate Burgers/cell/hot-property assumptions",C203,Static/low-T inputs are not hot-powder measurements.
+R05,Stored-energy equation and core/character assumptions,available with assumptions,S17 Eq. (6); A04-A10,C203,Only an isotropic elastic contribution is modelled.
+R06,Density-to-rate law calibrated for Huot,not available,A16-A18 explicitly assumed response ranges and functional form,C204,"S18 supplies a nanoscale uptake scale, not a transferable powder-desorption law."
+R07,Reference K/n and model adequacy,not calculated,C201 produces results after C002; actual reuse needs F001 approval,C204,No adopted coefficient is silently imported from P26.
+R08,Matched multi-temperature equilibrated PCT,not available; not required for reduced isothermal model,Defer van't Hoff and temperature-dependent thermodynamic predictions,excluded,No use of 623 K PCT as 573 K equilibrium.
+R09,"Atomic D, traps, particle transport geometry and interfacial mechanics",not required for this reduced model,"Defer microscopic/spatial diffusion, trapping and moving-front models",excluded,No unspecified diffusion coefficient or hydride shell is added.
+R10,Independent experimental uncertainty,not available where source does not report it,Preserve raster stress and source discrepancies without fabricated confidence intervals,C201-C206,Scenario ranges and digitization bounds are not experimental standard errors.

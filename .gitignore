@@ -1,0 +1,35 @@
+# Personal archive and agent controls
+/BackUp/
+AGENTS.md
+.git/
+.codex/
+.agents/
+.aws/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+# Local dependencies and generated caches
+.venv/
+venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+# Office locks and operating-system metadata
+~$*
+*.tmp
+.codex-*.tmp
+desktop.ini
+Thumbs.db
+.DS_Store
+# LaTeX build intermediates
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.out

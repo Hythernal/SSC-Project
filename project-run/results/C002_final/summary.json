@@ -1,0 +1,77 @@
+{
+  "status": "C201_C206_REDUCED_SCOPE_COMPLETE",
+  "T_K": 623,
+  "adopted_joint_vectors": 36,
+  "nominal_joint_vectors": 4,
+  "kinetic_state_count": 3240,
+  "validation_prediction_count": 19440,
+  "curve_time_nodes": 262,
+  "response_anchor_values": [
+    0.5,
+    0.9,
+    1,
+    1.1,
+    2
+  ],
+  "rate_multiplier_range": [
+    0.5,
+    2.0
+  ],
+  "response_family_comparison": {
+    "small": {
+      "covered_points_at_main_reference": 0,
+      "target_points": 6,
+      "minimum_RMSE_over_tested_states": 3.889989267643671,
+      "maximum_RMSE_over_tested_states": 4.210390349090007
+    },
+    "wide": {
+      "covered_points_at_main_reference": 0,
+      "target_points": 6,
+      "minimum_RMSE_over_tested_states": 2.799897344939161,
+      "maximum_RMSE_over_tested_states": 4.354707810543548
+    }
+  },
+  "required_multiplier_nominal_diagnostic_range": [
+    3.255175614382832,
+    6.330679269931258
+  ],
+  "required_multiplier_joint_fit_and_target_raster_diagnostic_range": [
+    3.0365534711833173,
+    10.340623450967318
+  ],
+  "reference_calibration_time_s": [
+    400.0,
+    1950.0
+  ],
+  "source_target_times_s": [
+    100.0,
+    200.0,
+    300.0,
+    400.0,
+    600.0,
+    800.0
+  ],
+  "targets_before_reference_calibration": 3,
+  "main_density_pressure_change_percent": [
+    -0.13999000751501178,
+    2.438041589640716
+  ],
+  "one_factor_pressure_change_percent": [
+    -0.981831140466094,
+    4.568139747620226
+  ],
+  "thermodynamic_states": 78,
+  "PCT_original_targets_in_overlap": 2,
+  "fit_to_ball_milled": false,
+  "new_inputs_or_assumptions_after_F001": 0,
+  "kinetic_thermodynamic_coupling": "Separate approved conditional response branches; no affinity-dependent spatial or pressure-step solver",
+  "approval_gaps": [],
+  "data_limitations": [
+    "Unknown Huot dislocation densities",
+    "Assumed reference capacity/offset",
+    "Early and mapped-clock extrapolation",
+    "Original measurement uncertainties unavailable",
+    "Single-temperature absorption equilibrium proxy; nonequilibrated unmilled desorption",
+    "Independent kinetic and energy closures, not microscopic causality"
+  ]
+}

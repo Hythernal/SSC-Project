@@ -1,0 +1,34 @@
+{
+  "checked_on_local": "2026-11-11T16:18:54+01:00",
+  "status": "PASS",
+  "pending_batch_counts": {
+    "B002": 7,
+    "B003": 8,
+    "B004": 44,
+    "B005": 38,
+    "B006": 81,
+    "B007": 16,
+    "B008": 60,
+    "B009": 5
+  },
+  "source_curves": 19,
+  "digitized_samples": 223,
+  "new_reported_parameters": 36,
+  "approved_parameters": 2,
+  "approved_observations": 0,
+  "original_measurement_uncertainties": "Unavailable where explicitly stated; no invented error bars",
+  "checks": [
+    "Image fingerprints",
+    "Axis-anchor residuals",
+    "Pixel/raw coordinate agreement",
+    "Log-pressure unit conversion",
+    "Minute/second conversion",
+    "Explicit legend exclusion",
+    "Extraction bounds",
+    "Source uncertainty notation",
+    "Source-state separation and approval boundary",
+    "Review links"
+  ],
+  "material_fits_or_simulations_run": false,
+  "errors": []
+}

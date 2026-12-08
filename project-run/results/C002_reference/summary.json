@@ -1,0 +1,64 @@
+{
+  "status": "C201_C202_C203_COMPLETE",
+  "reference_fits": 12,
+  "JMAK_K_range_s_inverse": [
+    0.0005404178155970137,
+    0.0005614939909152002
+  ],
+  "JMAK_n_range": [
+    2.620011429121983,
+    2.8044255635949344
+  ],
+  "JMAK_RMSE_range": [
+    0.04490061994769148,
+    0.08420071960365963
+  ],
+  "JMAK_outside_raster_counts": [
+    0,
+    1,
+    0,
+    1
+  ],
+  "main_density_free_energy_range_J_per_mol_H2": [
+    -7.256437023049224,
+    124.77345715965286
+  ],
+  "main_density_pressure_ratio_range": [
+    0.9986000999248499,
+    1.0243804158964072
+  ],
+  "all_one_factor_free_energy_range_J_per_mol_H2": [
+    -51.109287554192605,
+    231.37999988266634
+  ],
+  "scenario_count": 78,
+  "target_PCT_points_in_overlap": 2,
+  "baseline_absorption_log_pressure_RMSE": 0.32699071413985775,
+  "gas_constant_J_per_mol_K": 8.31446261815324,
+  "phase_properties": [
+    {
+      "phase": "Mg hcp",
+      "G_Pa": 19340254674.640114,
+      "nu": 0.27690622186925967,
+      "molar_volume_m3_per_mol_reaction": 1.3885286294166419e-05,
+      "B_Pa": 36898820058.997055,
+      "candidate_b_m": 3.2000000000000003e-10,
+      "method": "VRH stiffness tensor; fixed approved lattice and candidate basal b=a"
+    },
+    {
+      "phase": "MgH2 rutile",
+      "G_Pa": 35960000000.0,
+      "nu": 0.221,
+      "molar_volume_m3_per_mol_reaction": 1.852718842847623e-05,
+      "B_Pa": "",
+      "candidate_b_m": 3.0133000000000003e-10,
+      "method": "Reported Hill G/nu; fixed approved lattice and candidate <001> b=c"
+    }
+  ],
+  "pressure_reference": "Both approved absolute/gauge-offset interpretations retained",
+  "kinetic_prediction_status": "NOT RUN: pending F001 adoption of actual fitted coefficients",
+  "ball_milled_fit_calibration": false,
+  "thermal_limit": "No new enthalpy/entropy, hysteresis model or 573 K equilibrium transfer",
+  "fitted_coefficients_reused_as_inputs": false,
+  "maximum_solver_refinement_difference": 4.405477316282713e-09
+}

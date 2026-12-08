@@ -1,0 +1,17 @@
+{
+  "code_sha256": "8553c4095f75fafee59fea20343ee34616f57a3d42519a0bb145d15f70f84330",
+  "input_hashes": {
+    "results/C002_final/kinetic_states.csv": "b38b7ac63dd3d04f7815b11771cb79a676f21e3329e4944ab7b8c090f92536d8",
+    "results/C002_final/validation_envelopes.csv": "dbd55f95989d6cc1a987946772f2914487d7da35344b24d5f3f74e247c8fc423",
+    "results/C002_final/required_rate_diagnostic.csv": "b2053c3d2e4566e810e6287ff10ed70fd93bc3e565d2936a458fa3a6036406a0",
+    "01_input_data/approved/C002_v1/huot_observations.csv": "24099a66c1b0df62f1d8a61fc7b1899d95cb4aca741a48613ad9f18422736844"
+  },
+  "figure_hashes": {
+    "figures/C002_final/07_kinetic_density_families.png": "6f5d0f2c83c160bf8e9065d0ce4dcd317cf5d266e64db0f438eef2a0635c1d70",
+    "figures/C002_final/07_kinetic_density_families.svg": "7bae978e62491344e9fd740264310cf4731dd907d065e6edf3fafab71869873a",
+    "figures/C002_final/08_kinetic_parameter_sensitivity.png": "09dd73d80e29e75ed81691a53fe8c555ced3ea419df7e7b65407df80d8d7a0ab",
+    "figures/C002_final/08_kinetic_parameter_sensitivity.svg": "1759c5963cbcfdfeed683df87cda1408b19905162d43bc6d918498063dfe0293",
+    "figures/C002_final/09_validation_and_required_response.png": "ad761105c56d8ae33d6021f7365d743b23e2ad34aca29d6a45c164a6b0ac102d",
+    "figures/C002_final/09_validation_and_required_response.svg": "15f92e33a424fcde8bb32fdd37aeefebebf1ec0b3f4b9f9f7bdb79566db5b4ba"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "checked_on_local": "2026-11-11T15:50:17+01:00",
+  "status": "PASS",
+  "input_groups": 16,
+  "inventoried_sources": 11,
+  "candidate_specimens": 2,
+  "proposed_items": 2,
+  "approved_numerical_records": 2,
+  "numerical_assumptions": 0,
+  "self_checks": {
+    "reject_pending_batch": true,
+    "accept_matching_test_fixture": true,
+    "reject_changed_value": true,
+    "reject_unknown_version": true
+  },
+  "errors": [],
+  "material_calculations_run": false,
+  "interpretation": "Documentation checks only. No approval decision or scientific validity is inferred."
+}

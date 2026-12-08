@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checks": {
+    "included_IDs_exact": true,
+    "no_duplicate_manifest_IDs": true,
+    "submission_snapshot_statuses_preserved": true,
+    "approved_record_scope": true,
+    "proposed_assumptions_preserved": true,
+    "trace_sample_count": true,
+    "six_trace_series": true,
+    "raw_raster_calibration_and_signs": true,
+    "XLSX_exact_selected_IDs": true,
+    "XLSX_source_fields_and_SI_conversions": true,
+    "five_workbook_sheets": true,
+    "review_no_formulas": true
+  },
+  "errors": [],
+  "included_records": 231,
+  "selected_batch_counts": {
+    "B001": 2,
+    "B002": 7,
+    "B003": 8,
+    "B004": 44,
+    "B005": 14,
+    "B006": 29,
+    "B010": 29,
+    "B011": 98
+  },
+  "material_calculations_run": false,
+  "scientific_calculations_authorized": true,
+  "approval_status": "approved"
+}

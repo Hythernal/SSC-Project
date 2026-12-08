@@ -1,0 +1,101 @@
+{
+  "batch_id": "C002",
+  "version": 1,
+  "status": "pending",
+  "files": [
+    {
+      "relative_path": "approval_request.json",
+      "sha256": "1f5816a438b9054c0fd8c16a14bd959dbca55e097f24459e2e7f9b75ac452ba9",
+      "size": 3955
+    },
+    {
+      "relative_path": "assumptions.csv",
+      "sha256": "bf17ae3b89b61c801d012687699c7c824857d7cca5e79e2e5cf53b8811f57fd1",
+      "size": 14857
+    },
+    {
+      "relative_path": "availability.csv",
+      "sha256": "2aa47ba5af6dc776bd4b1a1cf6c4be6e85ffa54948e776ed95ba506367180946",
+      "size": 2273
+    },
+    {
+      "relative_path": "C002_v1_review.xlsx",
+      "sha256": "b4a2d49db3d5ab6ac56c589aca1e957964977b70f03b5cbbbb014c237bd42e65",
+      "size": 17302
+    },
+    {
+      "relative_path": "calculations.csv",
+      "sha256": "de979b20df980b3e62ef295d025ced47fe79848b1393047ed421bf7b51bec639",
+      "size": 2343
+    },
+    {
+      "relative_path": "external_density_context.csv",
+      "sha256": "5ace928c91d6c0fa322b7d8ff83479f2b5ffaea9aebde6f474b11825b3c75577",
+      "size": 5943
+    },
+    {
+      "relative_path": "huot_observations.csv",
+      "sha256": "c563b37bd078713a42b9c1d4bb2854d4387fad8378a1f2256f9003bc2e8d1591",
+      "size": 116824
+    },
+    {
+      "relative_path": "parameters.csv",
+      "sha256": "5c74ca6c4daa28f97e852ed7f523142497411f4da2d6f5d16c3d99c48edd26ec",
+      "size": 5945
+    },
+    {
+      "relative_path": "plan.md",
+      "sha256": "9d79b77d59a21dd2ca89a698b7ed5fd51561d29aea22a664acc293281d68fe5f",
+      "size": 5830
+    },
+    {
+      "relative_path": "retained_b001_context.csv",
+      "sha256": "c4e371d4a1e00f76ac44e2b0e2add3c83f6cc20e194443fd1a3844eba5957fbf",
+      "size": 2110
+    },
+    {
+      "relative_path": "review.md",
+      "sha256": "244fe160b21aaeb1a0a9261389b47d1b80740e98aa75f64b5885717d0c0b32aa",
+      "size": 4333
+    },
+    {
+      "relative_path": "source_issues.md",
+      "sha256": "573b509b4f8e795b59246ac8181baa88ca7ca3f7f89c09758e1f6db7692b41d0",
+      "size": 2694
+    },
+    {
+      "relative_path": "sources/benyelloul2015.pdf",
+      "sha256": "6d8a21562ba4d64a62fdaa854a84c588f7577e1b75318a666be494db0b0268d8",
+      "size": 1481052
+    },
+    {
+      "relative_path": "sources/cengeri2024.pdf",
+      "sha256": "a9e5c25070de7eac10bfde60377b55ed902fd89514eda8ee8f15f94b5ee7b73a",
+      "size": 6344487
+    },
+    {
+      "relative_path": "sources/hpci2025.pdf",
+      "sha256": "a159391c10f0185c1c8f34b4ea00903f0935227ce7f311d9b0e0e18974a15f24",
+      "size": 478003
+    },
+    {
+      "relative_path": "sources/zhou2019_manuscript.pdf",
+      "sha256": "ecc3afd16fb465170bdbb3a012ec12f0d328cab9de6088ffe4d0b944a69ff743",
+      "size": 6486633
+    },
+    {
+      "relative_path": "sources.csv",
+      "sha256": "1627d05ae5fa46bd33c10827cb5ec458e3b121ddd2392e0dba002624622e989a",
+      "size": 3044
+    },
+    {
+      "relative_path": "workbook_review.json",
+      "sha256": "be5a82c2410d60d2f4333f9812a38907081039ed3a8dfbbaa054ce19b5f4bf66",
+      "size": 535
+    }
+  ],
+  "manifest_self_excluded": true,
+  "documentation_checks_excluded": true,
+  "verification_script_sha256": "b213c710d99e039ee21238c4674fb244964000ec639c1e08b65e84c71e45a9b6",
+  "scientific_calculations_run": 0
+}
